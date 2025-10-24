@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "demonshotmc:light_iron_sword"
+    },
+    "title": "An iron sword.. but better!",
+    "description": "Crafted a light iron sword.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "demonshotmc:light_iron_ingot",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "demonshotmc:light_iron_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_redvein"
+  },
+  "result": "demonshotmc:redvein_ingot",
+  "experience": 1.5,
+  "cookingtime": 100
+}

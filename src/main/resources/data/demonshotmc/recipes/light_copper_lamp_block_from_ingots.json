@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " * ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:light_copper_ingot"
+    },
+    "*": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:light_copper_lamp_block"
+  }
+}

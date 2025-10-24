@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_apatite"
+  },
+  "result": "demonshotmc:apatite_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

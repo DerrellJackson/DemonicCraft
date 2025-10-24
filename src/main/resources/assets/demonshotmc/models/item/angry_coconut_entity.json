@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "demonshotmc:item/angry_coconut_entity_egg"
+  }
+}

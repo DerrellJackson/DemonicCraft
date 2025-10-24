@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " * ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:apatite_ingot"
+    },
+    "*": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:apatite_lamp_block"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_aqualium"
+  },
+  "result": "demonshotmc:aqualium_ingot",
+  "experience": 0.7,
+  "cookingtime": 100
+}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_jade"
+  },
+  "result": "demonshotmc:jade_ingot",
+  "experience": 0.75,
+  "cookingtime": 100
+}

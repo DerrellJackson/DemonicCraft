@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "group": "purple_dye",
+  "ingredients": [
+    {
+      "item": "demonshotmc:purple_thorn_eye_flower"
+    }
+  ],
+  "result": {
+    "item": "minecraft:purple_dye"
+  }
+}

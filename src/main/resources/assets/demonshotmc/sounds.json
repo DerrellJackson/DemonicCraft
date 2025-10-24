@@ -1,0 +1,29 @@
+{
+
+  "test_sound_break": {
+    "subtitle": "sounds.demonshotmc.test_sound_break",
+    "sounds": [
+      "demonshotmc:test_sound_break"
+    ]
+  },
+
+  "wilderness_forge_music_disc": {
+    "sounds": [
+      {
+        "name": "demonshotmc:wilderness_forge_music_disc",
+        "stream": true
+      }
+    ]
+  },
+
+  "after_the_darkness_altered_music_disc": {
+    "sounds": [
+      {
+        "name": "demonshotmc:after_the_darkness_altered_music_disc",
+        "stream": true
+      }
+    ]
+  }
+
+
+}

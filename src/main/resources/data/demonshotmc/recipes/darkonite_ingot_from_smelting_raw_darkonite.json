@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "demonshotmc:raw_darkonite"
+  },
+  "result": "demonshotmc:darkonite_ingot",
+  "experience": 1.2,
+  "cookingtime": 200
+}

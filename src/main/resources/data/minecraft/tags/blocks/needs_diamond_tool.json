@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "demonshotmc:pixium_ore_block",
+    "demonshotmc:purple_pixium_ore_block",
+    "demonshotmc:darkonite_ore_block"
+  ]
+}

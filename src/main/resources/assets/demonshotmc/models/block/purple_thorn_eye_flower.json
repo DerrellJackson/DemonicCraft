@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "demonshotmc:block/purple_thorn_eye_flower"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "demonshotmc:light_iron_ingot"
+    },
+    "title": "Wow it looks like iron!",
+    "description": "Smelted your first light iron ingot.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "demonshotmc:demonshotmc",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "demonshotmc:light_iron_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

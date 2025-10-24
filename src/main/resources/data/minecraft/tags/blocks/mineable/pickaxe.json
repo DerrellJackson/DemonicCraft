@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    "demonshotmc:apatite_ore_block",
+    "demonshotmc:aqualium_ore_block",
+    "demonshotmc:darkonite_ore_block",
+    "demonshotmc:jade_ore_block",
+    "demonshotmc:light_steel_ore_block",
+    "demonshotmc:light_copper_ore_block",
+    "demonshotmc:light_iron_ore_block",
+    "demonshotmc:pixium_ore_block",
+    "demonshotmc:purple_pixium_ore_block",
+    "demonshotmc:redvein_ore_block",
+
+    "demonshotmc:apatite_trapdoor",
+    "demonshotmc:aqualium_trapdoor",
+    "demonshotmc:darkonite_trapdoor",
+    "demonshotmc:jade_trapdoor",
+    "demonshotmc:light_copper_trapdoor",
+    "demonshotmc:light_iron_trapdoor",
+    "demonshotmc:light_copper_trapdoor",
+    "demonshotmc:pixium_trapdoor",
+    "demonshotmc:purple_pixium_trapdoor",
+    "demonshotmc:redvein_trapdoor",
+    "demonshotmc:sulfurnium_trapdoor",
+
+    "demonshotmc:redvein_door",
+    "demonshotmc:redvein_window_door",
+    "demonshotmc:sulfurnium_door",
+    "demonshotmc:sulfurnium_window_door"
+
+  ]
+}

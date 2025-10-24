@@ -1,0 +1,6 @@
+{
+  "parent": "demonshotmc:item/void_bow",
+  "textures": {
+    "layer0": "demonshotmc:item/void_bow_pulling_1"
+  }
+}

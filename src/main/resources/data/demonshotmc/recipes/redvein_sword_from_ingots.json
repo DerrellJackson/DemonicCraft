@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " # ",
+    " * "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:redvein_ingot"
+    },
+    "*": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:redvein_sword"
+  }
+}

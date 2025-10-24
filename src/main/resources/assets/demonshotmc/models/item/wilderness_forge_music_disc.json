@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "demonshotmc:item/wilderness_forge_music_disc"
+  }
+}

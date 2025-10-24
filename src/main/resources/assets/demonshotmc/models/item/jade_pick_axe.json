@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "demonshotmc:item/jade_pick_axe"
+  }
+}

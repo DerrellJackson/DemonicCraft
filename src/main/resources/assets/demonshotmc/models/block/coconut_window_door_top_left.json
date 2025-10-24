@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_left",
+  "textures": {
+    "bottom": "demonshotmc:block/coconut_window_door_bottom",
+    "top": "demonshotmc:block/coconut_window_door_top"
+  }
+}

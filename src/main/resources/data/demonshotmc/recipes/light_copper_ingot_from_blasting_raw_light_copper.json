@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_light_copper"
+  },
+  "result": "demonshotmc:light_copper_ingot",
+  "experience": 0.5,
+  "cookingtime": 100
+}

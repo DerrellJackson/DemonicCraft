@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+
+    "demonshotmc:coconut_trapdoor",
+    "demonshotmc:coconut_door",
+    "demonshotmc:coconut_window_door",
+    "demonshotmc:coconut_bar_door",
+    "demonshotmc:coconut_wood_block",
+    "demonshotmc:coconut_wood",
+    "demonshotmc:coconut_wood_planks_block",
+    "demonshotmc:stripped_coconut_plank"
+
+  ]
+}

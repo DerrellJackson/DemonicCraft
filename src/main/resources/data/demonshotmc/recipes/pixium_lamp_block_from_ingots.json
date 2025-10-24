@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " * ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:pixium_ingot"
+    },
+    "*": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:pixium_lamp_block"
+  }
+}

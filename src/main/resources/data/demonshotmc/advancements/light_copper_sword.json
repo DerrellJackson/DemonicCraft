@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "demonshotmc:light_copper_sword"
+    },
+    "title": "A basic weapon..",
+    "description": "Got a Light Copper Sword. Yay..",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "parent": "demonshotmc:light_copper_ingot",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "demonshotmc:light_copper_sword"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

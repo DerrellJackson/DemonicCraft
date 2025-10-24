@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "demonshotmc:block/redvein_window_door_bottom",
+    "top": "demonshotmc:block/redvein_window_door_top"
+  }
+}

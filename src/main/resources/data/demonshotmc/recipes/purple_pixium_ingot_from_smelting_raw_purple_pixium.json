@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "demonshotmc:raw_purple_pixium"
+  },
+  "result": "demonshotmc:purple_pixium_ingot",
+  "experience": 2,
+  "cookingtime": 200
+}

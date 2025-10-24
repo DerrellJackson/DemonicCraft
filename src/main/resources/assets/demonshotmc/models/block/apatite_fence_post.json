@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "texture_size": [32, 32],
+  "textures": {
+    "texture": "demonshotmc:block/apatite_fence"
+  }
+}

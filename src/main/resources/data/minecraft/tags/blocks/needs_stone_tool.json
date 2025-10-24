@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "demonshotmc:light_steel_ore_block",
+    "demonshotmc:light_copper_ore_block",
+    "demonshotmc:light_iron_ore_block",
+    "demonshotmc:apatite_lamp_block"
+  ]
+}

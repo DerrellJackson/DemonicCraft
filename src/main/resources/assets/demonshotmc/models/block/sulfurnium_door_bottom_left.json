@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_bottom_left",
+  "textures": {
+    "bottom": "demonshotmc:block/sulfurnium_door_bottom",
+    "top": "demonshotmc:block/sulfurnium_door_top"
+  }
+}

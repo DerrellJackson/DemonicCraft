@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "***",
+    "***"
+  ],
+  "key": {
+    "*": {
+      "item": "demonshotmc:light_copper_ingot"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:light_copper_trapdoor"
+  }
+}

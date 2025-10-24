@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "** ",
+    "gg ",
+    "** "
+  ],
+  "key": {
+    "*": {
+      "item": "demonshotmc:redvein_ingot"
+    },
+    "g": {
+      "item": "minecraft:glass"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:redvein_window_door",
+    "count": 3
+  }
+}

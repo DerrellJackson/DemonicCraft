@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_trapdoor_top",
+  "textures": {
+    "texture": "demonshotmc:block/purple_pixium_trapdoor"
+  }
+}

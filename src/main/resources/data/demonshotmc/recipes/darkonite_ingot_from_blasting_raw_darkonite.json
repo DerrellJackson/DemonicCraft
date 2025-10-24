@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_darkonite"
+  },
+  "result": "demonshotmc:darkonite_ingot",
+  "experience": 1.2,
+  "cookingtime": 100
+}

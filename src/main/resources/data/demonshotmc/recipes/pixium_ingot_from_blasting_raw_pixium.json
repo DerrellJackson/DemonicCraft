@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": {
+    "item": "demonshotmc:raw_pixium"
+  },
+  "result": "demonshotmc:pixium_ingot",
+  "experience": 2,
+  "cookingtime": 100
+}

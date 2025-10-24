@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    " * ",
+    "   "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:darkonite_ingot"
+    },
+    "*": {
+      "item": "minecraft:glowstone"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:darkonite_lamp_block"
+  }
+}

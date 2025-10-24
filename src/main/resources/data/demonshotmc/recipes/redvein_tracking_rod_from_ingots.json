@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "###",
+    "# #"
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:redvein_ingot"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:redvein_tracking_rod"
+  }
+}

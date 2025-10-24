@@ -1,0 +1,6 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "demonshotmc:item/after_the_darkness_altered_music_disc"
+  }
+}

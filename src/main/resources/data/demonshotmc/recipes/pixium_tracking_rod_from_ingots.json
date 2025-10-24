@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "#P#",
+    "P P"
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:pixium_ingot"
+    },
+    "P": {
+      "item":"demonshotmc:purple_pixium_ingot"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:pixium_tracking_rod"
+  }
+}

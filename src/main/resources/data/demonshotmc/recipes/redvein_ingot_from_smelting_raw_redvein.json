@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "demonshotmc:raw_redvein"
+  },
+  "result": "demonshotmc:redvein_ingot",
+  "experience": 1.5,
+  "cookingtime": 200
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    " * ",
+    " * "
+  ],
+  "key": {
+    "#": {
+      "item": "demonshotmc:void_essence"
+    },
+    "*": {
+      "item": "demonshotmc:darkonite_ingot"
+    }
+  },
+  "result": {
+    "item": "demonshotmc:void_pick_axe"
+  }
+}
